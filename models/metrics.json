@@ -1,0 +1,132 @@
+{
+  "best_model": "gradient_boosting",
+  "all_models": {
+    "ridge": {
+      "cv_r2_mean": 0.9199349337204378,
+      "cv_r2_std": 0.004341608341803051,
+      "test_r2": 0.9207211244253308,
+      "test_mae": 32706.402675446738,
+      "test_mape": 0.1297881916270614
+    },
+    "random_forest": {
+      "cv_r2_mean": 0.9273019331799219,
+      "cv_r2_std": 0.005785443350615979,
+      "test_r2": 0.9289473248285893,
+      "test_mae": 32016.505762962894,
+      "test_mape": 0.11262141372106345
+    },
+    "gradient_boosting": {
+      "cv_r2_mean": 0.9494185736684315,
+      "cv_r2_std": 0.005292036525178082,
+      "test_r2": 0.9518679906488445,
+      "test_mae": 25366.32345380383,
+      "test_mape": 0.08275158463928105
+    }
+  },
+  "feature_importance": [
+    [
+      "num__sqft",
+      0.6287558133532801
+    ],
+    [
+      "cat__city_Georgetown",
+      0.16250810192121326
+    ],
+    [
+      "cat__city_Clinton",
+      0.05868173099843323
+    ],
+    [
+      "cat__city_Springfield",
+      0.03490975574646008
+    ],
+    [
+      "cat__city_Riverdale",
+      0.029740041044038105
+    ],
+    [
+      "cat__condition_Excellent",
+      0.025100617015442174
+    ],
+    [
+      "num__crime_index",
+      0.013739655211598291
+    ],
+    [
+      "cat__condition_Good",
+      0.010335808575757721
+    ],
+    [
+      "num__house_age_years",
+      0.009329998878561568
+    ],
+    [
+      "cat__condition_Poor",
+      0.006735068192841593
+    ],
+    [
+      "cat__city_Madison",
+      0.003955014123937188
+    ],
+    [
+      "num__distance_to_city_center_km",
+      0.0036149816639968733
+    ],
+    [
+      "num__school_rating",
+      0.0033524496882065204
+    ],
+    [
+      "num__bathrooms",
+      0.00273411396201906
+    ],
+    [
+      "num__has_pool",
+      0.001561029626279078
+    ],
+    [
+      "num__bedrooms",
+      0.0011757404822538454
+    ],
+    [
+      "num__has_basement",
+      0.001130154585552548
+    ],
+    [
+      "cat__city_Fairview",
+      0.0010064883171839593
+    ],
+    [
+      "num__garage_spaces",
+      0.0008765143392071939
+    ],
+    [
+      "num__lot_size_sqft",
+      0.0003443812106416167
+    ],
+    [
+      "num__stories",
+      0.0003229485074694433
+    ],
+    [
+      "cat__condition_Fair",
+      8.959255562659326e-05
+    ]
+  ],
+  "features_used": [
+    "sqft",
+    "bedrooms",
+    "bathrooms",
+    "lot_size_sqft",
+    "house_age_years",
+    "garage_spaces",
+    "stories",
+    "has_pool",
+    "has_basement",
+    "school_rating",
+    "crime_index",
+    "distance_to_city_center_km",
+    "city",
+    "condition"
+  ]
+}

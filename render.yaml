@@ -1,0 +1,21 @@
+# Render Blueprint (Infrastructure as Code)
+# https://render.com/docs/infrastructure-as-code
+#
+# Deploys the app WITHOUT Docker, using Render's native Python runtime.
+# Push this file to your repo root, then in Render: New -> Blueprint -> select this repo.
+
+services:
+  - type: web
+    name: house-price-predictor
+    runtime: python
+    plan: free
+    branch: master
+    buildCommand: >
+      pip install -r requirements.txt &&
+      python src/generate_data.py --n 5000 --out data/houses.csv &&
+      python src/train.py --data data/houses.csv --models_dir models
+    startCommand: gunicorn api:app --bind 0.0.0.0:$PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+    healthCheckPath: /health
